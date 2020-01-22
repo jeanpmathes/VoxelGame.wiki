@@ -4,3 +4,7 @@ Welcome to the VoxelGame wiki! This page will try to explain all steps of develo
 The first goal was to render a single textured block:
 ![First Block](https://user-images.githubusercontent.com/49759783/72908449-c2dc4d00-3d35-11ea-9721-7e6e199f5751.png)
 While there are some problems with the perspective, this is a great start.
+
+# Some More Blocks
+The next step was to add different blocks (grass, dirt and stone) and render multiple blocks on screen. For this a block class was created, for every block only one instance exists. References to these three instances are stored in a 3D array with the size 32x32x32. This means that 32768 blocks are renderend every frame. And for every block multiple GL calls are made, which leads to a lot of lag. Therefore the next step is to optimize rendering and maybe reduce the amount of blocks.
+![Many Blocks](https://user-images.githubusercontent.com/49759783/72931071-845a8880-3d5d-11ea-93f1-80d8df046e3f.png)
