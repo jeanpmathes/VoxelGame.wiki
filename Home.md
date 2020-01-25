@@ -8,3 +8,7 @@ While there are some problems with the perspective, this is a great start.
 # Some More Blocks
 The next step was to add different blocks (grass, dirt and stone) and render multiple blocks on screen. For this a block class was created, for every block only one instance exists. References to these three instances are stored in a 3D array with the size 32x32x32. This means that 32768 blocks are renderend every frame. And for every block multiple GL calls are made, which leads to a lot of lag. Therefore the next step is to optimize rendering and maybe reduce the amount of blocks.
 ![Many Blocks](https://user-images.githubusercontent.com/49759783/72931071-845a8880-3d5d-11ea-93f1-80d8df046e3f.png)
+
+# Textures
+Before the chunk rendering can be optimized the way textures work has to be changed. The best to way to set the textures is a texture atlas (a single texture that contains all block textures), because it requires only a single call to bind it and does not have to be changed for every block. Here is the current texture atlas, which was created by the game at runtime:
+![Texture Atlas](https://user-images.githubusercontent.com/49759783/73126658-d269c900-3fb5-11ea-9c2a-a0bc7911bcc7.png)
