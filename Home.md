@@ -15,3 +15,4 @@ Before the chunk rendering can be optimized the way textures work has to be chan
 
 # Sections
 Instead of rendering every single block, sections of the world (32x32x32) can be rendered at once. Every section creates a mesh of all visible blocks that it contains and renders only this mesh. This increases the performance and allows to have more blocks than before. However a new problem arises: With a higher amount of sections, the program requires too much memory. 
+![Many Sections](https://user-images.githubusercontent.com/49759783/73677028-b9e46780-46b5-11ea-82fc-4ff7c980c7e1.png)
