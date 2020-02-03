@@ -3,6 +3,7 @@ Welcome to the VoxelGame wiki! This page will try to explain all steps of develo
 # The First Block
 The first goal was to render a single textured block:
 ![First Block](https://user-images.githubusercontent.com/49759783/72908449-c2dc4d00-3d35-11ea-9721-7e6e199f5751.png)
+
 While there are some problems with the perspective, this is a great start.
 
 # Some More Blocks
@@ -11,7 +12,7 @@ The next step was to add different blocks (grass, dirt and stone) and render mul
 
 # Textures
 Before the chunk rendering can be optimized the way textures work has to be changed. The best to way to set the textures is a texture atlas (a single texture that contains all block textures), because it requires only a single call to bind it and does not have to be changed for every block. Here is the current texture atlas, which was created by the game at runtime:
-<img src="https://user-images.githubusercontent.com/49759783/73126658-d269c900-3fb5-11ea-9c2a-a0bc7911bcc7.png" width=512 align=left>
+<img src="https://user-images.githubusercontent.com/49759783/73126658-d269c900-3fb5-11ea-9c2a-a0bc7911bcc7.png" width=512 align=center>
 
 # Sections
 Instead of rendering every single block, sections of the world (32x32x32) can be rendered at once. Every section creates a mesh of all visible blocks that it contains and renders only this mesh. This increases the performance and allows to have more blocks than before. However a new problem arises: With a higher amount of sections, the program requires too much memory. 
