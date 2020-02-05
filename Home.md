@@ -17,3 +17,7 @@ Before the chunk rendering can be optimized the way textures work has to be chan
 # Sections
 Instead of rendering every single block, sections of the world (32x32x32) can be rendered at once. Every section creates a mesh of all visible blocks that it contains and renders only this mesh. This increases the performance and allows to have more blocks than before. However a new problem arises: With a higher amount of sections, the program requires too much memory. 
 ![Many Sections](https://user-images.githubusercontent.com/49759783/73677028-b9e46780-46b5-11ea-82fc-4ff7c980c7e1.png)
+
+# Transparency?
+The most basic form of transparency is to not render every part of a block where it should be transparent by discarding the fragments. This does not support blending but is enough for most blocks. This was not the only new thing in this steps; a new block type was added: the cross block.
+![Grass, glass and leaves](https://user-images.githubusercontent.com/49759783/73854620-191bb680-4833-11ea-9c17-b7ce737bc5a4.png)
