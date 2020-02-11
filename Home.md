@@ -21,3 +21,6 @@ Instead of rendering every single block, sections of the world (32x32x32) can be
 # Transparency?
 The most basic form of transparency is to not render every part of a block where it should be transparent by discarding the fragments. This does not support blending but is enough for most blocks. This was not the only new thing in this steps; a new block type was added: the cross block.
 ![Grass, glass and leaves](https://user-images.githubusercontent.com/49759783/73854620-191bb680-4833-11ea-9c17-b7ce737bc5a4.png)
+
+# Chunks and Worlds
+Instead of storing all sections in one big array, a column of 32 sections is combined in a chunk. And these chunks are then stored by the world.
