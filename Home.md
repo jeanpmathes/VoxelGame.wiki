@@ -23,4 +23,4 @@ The most basic form of transparency is to not render every part of a block where
 ![Grass, glass and leaves](https://user-images.githubusercontent.com/49759783/73854620-191bb680-4833-11ea-9c17-b7ce737bc5a4.png)
 
 # Chunks and Worlds
-Instead of storing all sections in one big array, a column of 32 sections is combined in a chunk. And these chunks are then stored by the world.
+Instead of storing all sections in one big array, a column of 32 sections is combined in a chunk. And these chunks are then stored by the world. One optimization for creating the section mesh is to check blocks in neighboring sections, this reduces the memory useage as each section mesh now is smaller.
