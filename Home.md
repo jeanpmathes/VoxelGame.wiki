@@ -24,3 +24,12 @@ The most basic form of transparency is to not render every part of a block where
 
 # Chunks and Worlds
 Instead of storing all sections in one big array, a column of 32 sections is combined in a chunk. And these chunks are then stored by the world. One optimization for creating the section mesh is to check blocks in neighboring sections, this reduces the memory useage as each section mesh now is smaller. Another optimization is to replace the three-dimensional block array with a one-dimensional array, because normal arrays can be accessed faster. Furthermore instead of storing references in the arrays, ushorts can be used. This reduces memeory usage a lot but increases performance usage as the numbers have to be converted to Blocks.
+
+# Very BasicWorld Generation
+World generation is an important part of a voxel game. This first version does not really generates interesting worlds, but it allows to test the basics. World generation is like a mathematical formula: You enter coordinates and get the block that should be there. This allows to generate new chunks after other chunks have already been created that seamlessly fit together. In this basic version of worldgen two options are available, flat and sine.
+Flat:
+![Flat](https://user-images.githubusercontent.com/49759783/74866514-4bf59c80-5353-11ea-9fb4-eefa981a9423.png)
+Sine:
+![Sine A (with a small error)](https://user-images.githubusercontent.com/49759783/74866569-629bf380-5353-11ea-8441-3beda8629e63.png)
+![Sine B](https://user-images.githubusercontent.com/49759783/74866606-734c6980-5353-11ea-857e-2681dd29d49a.png)
+![Sine C](https://user-images.githubusercontent.com/49759783/74866657-82cbb280-5353-11ea-9c93-3b2bc45dd827.png)
