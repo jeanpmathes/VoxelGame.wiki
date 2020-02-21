@@ -37,6 +37,6 @@ Sine:
 ![Sine C](https://user-images.githubusercontent.com/49759783/74866657-82cbb280-5353-11ea-9c93-3b2bc45dd827.png)
 
 # Using Noise
-Because simple mathematical functions do not really create great worlds, it is better to use noise functions like perlin noise. The world still look boring, but offer mountains, empty lakes and caves. The noise functions are called very often, which masively increases load times. Because of that the method generating a single block is replaced by a method that generates an entire column of blocks.
+Because simple mathematical functions do not really create great worlds, it is better to use noise functions like perlin noise. The worlds still look boring, but offer mountains, empty lakes and caves. The noise functions are called very often, which masively increases load times. Because of that the method generating a single block is replaced by a method that generates an entire column of blocks.
 ![Cave](https://user-images.githubusercontent.com/49759783/74980397-ac0e4080-5430-11ea-9786-96a835a5629b.png)
 ![A new world](https://user-images.githubusercontent.com/49759783/74980407-ae709a80-5430-11ea-8397-938a60c2f74a.png)
