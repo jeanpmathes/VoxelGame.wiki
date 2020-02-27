@@ -1,0 +1,40 @@
+# The First Block
+The first goal is to render a single textured block:
+![First Block](https://user-images.githubusercontent.com/49759783/72908449-c2dc4d00-3d35-11ea-9721-7e6e199f5751.png)
+
+While there are some problems with the perspective, this is a great start.
+
+# Some More Blocks
+The next step is to add different blocks (grass, dirt and stone) and render multiple blocks on screen. For this a block class is created, for every block only one instance exists. References to these three instances are stored in a 3D array with the size 32x32x32. This means that 32768 blocks are renderend every frame. And for every block multiple GL calls are made, which leads to a lot of lag. Therefore the next step is to optimize rendering and maybe reduce the amount of blocks.
+![Many Blocks](https://user-images.githubusercontent.com/49759783/72931071-845a8880-3d5d-11ea-93f1-80d8df046e3f.png)
+
+# Textures
+Before the chunk rendering can be optimized the way textures work has to be changed. The best to way to set the textures is a texture atlas (a single texture that contains all block textures), because it requires only a single call to bind it and does not have to be changed for every block. Here is the current texture atlas, which was created by the game at runtime:
+<img src="https://user-images.githubusercontent.com/49759783/73126658-d269c900-3fb5-11ea-9c2a-a0bc7911bcc7.png" width=512 align=center>
+
+# Sections
+Instead of rendering every single block, sections of the world (32x32x32) can be rendered at once. Every section creates a mesh of all visible blocks that it contains and renders only this mesh. This increases the performance and allows to have more blocks than before. However a new problem arises: With a higher amount of sections, the program requires too much memory. 
+![Many Sections](https://user-images.githubusercontent.com/49759783/73677028-b9e46780-46b5-11ea-82fc-4ff7c980c7e1.png)
+
+# Transparency?
+The most basic form of transparency is to not render every part of a block where it should be transparent by discarding the fragments. This does not support blending but is enough for most blocks. This was not the only new thing in this steps; a new block type was added: the cross block.
+![Grass, glass and leaves](https://user-images.githubusercontent.com/49759783/73854620-191bb680-4833-11ea-9c17-b7ce737bc5a4.png)
+
+# Chunks and Worlds
+Instead of storing all sections in one big array, a column of 32 sections is combined in a chunk. And these chunks are then stored by the world. One optimization for creating the section mesh is to check blocks in neighboring sections, this reduces the memory useage as each section mesh now is smaller. Another optimization is to replace the three-dimensional block array with a one-dimensional array, because normal arrays can be accessed faster. Furthermore instead of storing references in the arrays, ushorts can be used. This reduces memeory usage a lot but increases performance usage as the numbers have to be converted to Blocks.
+
+# Very Basic World Generation
+World generation is an important part of a voxel game. This first version does not really generates interesting worlds, but it allows to test the basics. World generation is like a mathematical formula: You enter coordinates and get the block that should be there. This allows to generate new chunks after other chunks have already been created that seamlessly fit together. In this basic version of worldgen two options are available, flat and sine.
+Flat:
+![Flat](https://user-images.githubusercontent.com/49759783/74866514-4bf59c80-5353-11ea-9fb4-eefa981a9423.png)
+
+Sine:
+
+![Sine A (with a small error)](https://user-images.githubusercontent.com/49759783/74866569-629bf380-5353-11ea-8441-3beda8629e63.png)
+![Sine B](https://user-images.githubusercontent.com/49759783/74866606-734c6980-5353-11ea-857e-2681dd29d49a.png)
+![Sine C](https://user-images.githubusercontent.com/49759783/74866657-82cbb280-5353-11ea-9c93-3b2bc45dd827.png)
+
+# Using Noise
+Because simple mathematical functions do not really create great worlds, it is better to use noise functions like perlin noise. The worlds still look boring, but offer mountains, empty lakes and caves. The noise functions are called very often, which masively increases load times. Because of that the method generating a single block is replaced by a method that generates an entire column of blocks.
+![Cave](https://user-images.githubusercontent.com/49759783/74980397-ac0e4080-5430-11ea-9786-96a835a5629b.png)
+![A new world](https://user-images.githubusercontent.com/49759783/74980407-ae709a80-5430-11ea-8397-938a60c2f74a.png)
