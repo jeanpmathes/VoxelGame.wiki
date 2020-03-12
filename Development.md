@@ -38,3 +38,6 @@ Sine:
 Because simple mathematical functions do not really create great worlds, it is better to use noise functions like perlin noise. The worlds still look boring, but offer mountains, empty lakes and caves. The noise functions are called very often, which masively increases load times. Because of that the method generating a single block is replaced by a method that generates an entire column of blocks.
 ![Cave](https://user-images.githubusercontent.com/49759783/74980397-ac0e4080-5430-11ea-9786-96a835a5629b.png)
 ![A new world](https://user-images.githubusercontent.com/49759783/74980407-ae709a80-5430-11ea-8397-938a60c2f74a.png)
+
+# Physics and Collision
+Physics and collisions are important elements of nearly every game. The physics calculations manly use some simple calculations like F = m * a (force = mass * acceleration) and v = a * t (velocity = acceleration * time). The player has a position which is changed every game update according to velocity, forces like gravity, and the user input. Before the movement is applied to the position the target position is checked using AABB (Axis-Aligned Bounding Box) intersection checks.
