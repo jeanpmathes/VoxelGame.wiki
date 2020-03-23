@@ -43,5 +43,9 @@ Because simple mathematical functions do not really create great worlds, it is b
 Physics and collisions are important elements of nearly every game. The physics calculations manly use some simple calculations like F = m * a (force = mass * acceleration) and v = a * t (velocity = acceleration * time). The player has a position which is changed every game update according to velocity, forces like gravity, and the user input. Before the movement is applied to the position the target position is checked using AABB (Axis-Aligned Bounding Box) intersection checks.
 
 # Block Selection
-Before destroying or placing blocks, the location for destroying/placing has to be selected first. For this, all blocks that are on a ray are selected and then it is checked if the bounding box of the ray intersects the block.
+Before destroying or placing blocks, the location for destroying/placing has to be selected first. For this, all blocks that are on a ray are selected using a voxel traversal algorithm and then it is checked if the bounding box of the ray intersects the block.
 ![Selected Block](https://user-images.githubusercontent.com/49759783/76685974-2b4df900-6618-11ea-9ee6-f46b283839bd.png)
+
+This also works for blocks with unusual bounding boxes.
+
+![Flowers](https://user-images.githubusercontent.com/49759783/77341802-92ae2c00-6d2f-11ea-8d7c-ddb6d1cde3b3.png)
