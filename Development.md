@@ -49,3 +49,8 @@ Before destroying or placing blocks, the location for destroying/placing has to 
 This also works for blocks with unusual bounding boxes.
 
 ![Flowers](https://user-images.githubusercontent.com/49759783/77341802-92ae2c00-6d2f-11ea-8d7c-ddb6d1cde3b3.png)
+
+# Building and Destroying
+The most important aspect of a voxel game is the ability to change the world. Both building and destroying are such changes to the world, in both cases one block has to be replaced by another. Then the changed section has to be remeshed.
+
+![First building](https://user-images.githubusercontent.com/49759783/77851429-73a11580-71d9-11ea-8341-162c8ecbf88d.png)
