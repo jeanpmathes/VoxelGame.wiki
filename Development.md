@@ -54,3 +54,6 @@ This also works for blocks with unusual bounding boxes.
 The most important aspect of a voxel game is the ability to change the world. Both building and destroying are such changes to the world, in both cases one block has to be replaced by another. Then the changed section has to be remeshed.
 
 ![First building](https://user-images.githubusercontent.com/49759783/77851429-73a11580-71d9-11ea-8341-162c8ecbf88d.png)
+
+# Block Updates
+Sometimes blocks have to react to a change in their environment. One example for this are plants like the grass and flowers, which have to be destroyed when there is no block beneath them. To achieve this, when a block in the world is changed, the surrounding blocks recieve a block update.
