@@ -60,3 +60,6 @@ Sometimes blocks have to react to a change in their environment. One example for
 
 # Asynchronous Chunk Generation
 Currently the world has a fixed size, but the goal is that new chunks are added whenever the player moves. For this to be possible, chunks have to be generated asynchronously unless one wants to freeze the game every time the game generates a new chunk.
+
+# New Chunks
+When the player moves, the area around it is checked and new chunks are added when needed. The meshing process is split over multiple update steps to reduce the impact on the frame rate. But with new chunks beeing added when the player moves, another system becomes very important: deleting no longer needed chunks.
