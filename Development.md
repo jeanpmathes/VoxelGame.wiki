@@ -63,3 +63,6 @@ Currently the world has a fixed size, but the goal is that new chunks are added 
 
 # New Chunks
 When the player moves, the area around it is checked and new chunks are added when needed. The meshing process is split over multiple update steps to reduce the impact on the frame rate. But with new chunks beeing added when the player moves, another system becomes very important: deleting no longer needed chunks.
+
+# Saving and Loading
+Deleting no longer needed chunks is necessary, as only a limited amount of processing power and memory are available. But if they are just deleted, every change to the world is lost forever. That is why saving and loading is required. There are many different ways to save an object, a simple to use (but not optimal) way is to use binary serialization, which produces smaller files than for example json serialization.
