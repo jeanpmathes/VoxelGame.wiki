@@ -7,3 +7,5 @@ Welcome to the VoxelGame wiki!
 # Versions
 
 [1.0.0](https://github.com/pershingthesecond/VoxelGame/wiki/The-First-Release) The First Release
+
+[1.1.0](https://github.com/pershingthesecond/VoxelGame/wiki/The-World-Update) The World Update
