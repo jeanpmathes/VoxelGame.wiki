@@ -66,3 +66,8 @@ When the player moves, the area around it is checked and new chunks are added wh
 
 # Saving and Loading
 Deleting no longer needed chunks is necessary, as only a limited amount of processing power and memory are available. But if they are just deleted, every change to the world is lost forever. That is why saving and loading is required. There are many different ways to save an object, a simple to use (but not optimal) way is to use binary serialization, which produces smaller files than for example json serialization.
+
+# Rotating Blocks
+Some blocks, like the log, should offer a way of rotating them so they can be used in a more flexible way. One simple method to achieve this would be to add multiple different blocks with differetn textures, but it would be a waste. A much better way is to give every block some memory where it can story data like its orientation. But how should this memory be stored? Because short integers are used to store the blocks, every block uses 16 bit of memory, all of which are used to store the block ID. If one would limit the amount of unique blocks to 2048 blocks, the highest block ID would only require 11 bit to store it. This means that every block has 5 unused bits, and these can be used to store block data.
+
+![Rotated Logs](https://user-images.githubusercontent.com/49759783/80739021-1bca3700-8b16-11ea-9b72-0d1f32aaed44.png)
