@@ -12,6 +12,8 @@ The next step is to add different blocks (grass, dirt and stone) and render mult
 Before the chunk rendering can be optimized the way textures work has to be changed. The best to way to set the textures is a texture atlas (a single texture that contains all block textures), because it requires only a single call to bind it and does not have to be changed for every block. Here is the current texture atlas, which was created by the game at runtime:
 <img src="https://user-images.githubusercontent.com/49759783/73126658-d269c900-3fb5-11ea-9c2a-a0bc7911bcc7.png" width=512 align=center>
 
+There is however an alternative to a texture atlas, which will be explained later.
+
 # Sections
 Instead of rendering every single block, sections of the world (32x32x32) can be rendered at once. Every section creates a mesh of all visible blocks that it contains and renders only this mesh. This increases the performance and allows to have more blocks than before. However a new problem arises: With a higher amount of sections, the program requires too much memory. 
 ![Many Sections](https://user-images.githubusercontent.com/49759783/73677028-b9e46780-46b5-11ea-82fc-4ff7c980c7e1.png)
@@ -71,3 +73,6 @@ Deleting no longer needed chunks is necessary, as only a limited amount of proce
 Some blocks, like the log, should offer a way of rotating them so they can be used in a more flexible way. One simple method to achieve this would be to add multiple different blocks with differetn textures, but it would be a waste. A much better way is to give every block some memory where it can story data like its orientation. But how should this memory be stored? Because short integers are used to store the blocks, every block uses 16 bit of memory, all of which are used to store the block ID. If one would limit the amount of unique blocks to 2048 blocks, the highest block ID would only require 11 bit to store it. This means that every block has 5 unused bits, and these can be used to store block data.
 
 ![Rotated Logs](https://user-images.githubusercontent.com/49759783/80739021-1bca3700-8b16-11ea-9b72-0d1f32aaed44.png)
+
+# Array Texture
+A texture atlas has many advantages to using many single textures, but there are also significant disadvantages. Texture cannot be automaticly repeated, which is required for some mesh optimizations. Colors of different textures can affect other textures around them. UV coordinates are very small and not intuitive, as only a small part of the complete texture can be used. This is why Array Textures exist. They are a single object consisting of many different textures of the same size. To use them, additionally to sending UV and position data, an index has to be send for every vertex.
