@@ -76,3 +76,6 @@ Some blocks, like the log, should offer a way of rotating them so they can be us
 
 # Array Texture
 A texture atlas has many advantages to using many single textures, but there are also significant disadvantages. Texture cannot be automaticly repeated, which is required for some mesh optimizations. Colors of different textures can affect other textures around them. UV coordinates are very small and not intuitive, as only a small part of the complete texture can be used. This is why Array Textures exist. They are a single object consisting of many different textures of the same size. To use them, additionally to sending UV and position data, an index has to be send for every vertex.
+
+# Random Updates
+To simulate plant growth and allow blocks to change and adapt to their environment, random updates can be used. This means that every game update cycly a fixed amount of random blocks recieves an update.
