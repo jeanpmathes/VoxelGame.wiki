@@ -17,6 +17,6 @@ This buffer is used for blocks that are always rendered completly.
 
 `float: 32bit (z position)`
 
-`int: nnnn nnnn nnnn nnn- ---- --uu uuuv vvvv (n: normal; uv: texture coords)`
+`int: nnnn nooo oopp ppp- ---- --uu uuuv vvvv (nop: normal; uv: texture coords)`
 
 `int: tttt tttt t--- ---- ---- iiii iiii iiii (t: tint; i: texture index)`
