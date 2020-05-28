@@ -6,7 +6,7 @@ The simple buffer is meant for full blocks where each side can be rendered separ
 
 `int: ---- ---- ---n nnxx xxxx yyyy yyzz zzzz (n: normal; xyz: position)`
 
-`int: tttt tttt t--- -oo- ---- iiii iiii iiii (t: tint; o: orientation; i: texture index)`
+`int: tttt tttt t--- -uv- ---- iiii iiii iiii (t: tint; uv: texture coords; i: texture index)`
 
 ## Complex Buffer
 This buffer is used for blocks that are always rendered completly.
