@@ -82,3 +82,8 @@ To simulate plant growth and allow blocks to change and adapt to their environme
 
 # Compacted Mesh Data
 Currently every vertex requires three floats for the position, two floats for the UV coordinates, one int for the texture index, and one uint to store the index. All of these values require 32 bit each - which is way too much, because many of these values never require that much space. The texture index for example would propbably never require more than 15 bit. To solve this waste of bits, the meshing code has to compact all information into integers and the shaders then have to get the information out of the integers that are sent to the GPU. More data then before, for example normals, can be added to the compacted data and it is still smaller than before.
+
+# Simple Shading
+As mentioned before now additional data like normals can be given to each vertex. These normals can then be used by the fragment shader to create basic shading. While being far from a real lighting system, it still has some effect.
+
+![Comparison](https://user-images.githubusercontent.com/49759783/83556171-b9e35f80-a50f-11ea-97e4-6cede9fc7214.jpg)
