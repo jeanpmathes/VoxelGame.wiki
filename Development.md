@@ -79,3 +79,6 @@ A texture atlas has many advantages to using many single textures, but there are
 
 # Random Updates
 To simulate plant growth and allow blocks to change and adapt to their environment, random updates can be used. This means that every game update cycly a fixed amount of random blocks recieves an update.
+
+# Compacted Mesh Data
+Currently every vertex requires three floats for the position, two floats for the UV coordinates, one int for the texture index, and one uint to store the index. All of these values require 32 bit each - which is way too much, because many of these values never require that much space. The texture index for example would propbably never require more than 15 bit. To solve this waste of bits, the meshing code has to compact all information into integers and the shaders then have to get the information out of the integers that are sent to the GPU. More data then before, for example normals, can be added to the compacted data and it is still smaller than before.
