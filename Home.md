@@ -13,4 +13,5 @@ Welcome to the VoxelGame wiki!
 # Technical Descriptions
 
 [Section Buffers](https://github.com/pershingthesecond/VoxelGame/wiki/Section-Buffers)
+
 [Block Texture Alpha](https://github.com/pershingthesecond/VoxelGame/wiki/Block-Texture-Alpha)
