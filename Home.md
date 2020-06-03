@@ -12,4 +12,4 @@ Welcome to the VoxelGame wiki!
 
 # Technical Descriptions
 
-[Development](https://github.com/pershingthesecond/VoxelGame/wiki/Section-Buffers)
+[Section Buffers](https://github.com/pershingthesecond/VoxelGame/wiki/Section-Buffers)
