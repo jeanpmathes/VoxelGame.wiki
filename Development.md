@@ -87,3 +87,9 @@ Currently every vertex requires three floats for the position, two floats for th
 As mentioned before now additional data like normals can be given to each vertex. These normals can then be used by the fragment shader to create basic shading. While being far from a real lighting system, it still has some effect.
 
 ![Comparison](https://user-images.githubusercontent.com/49759783/83556171-b9e35f80-a50f-11ea-97e4-6cede9fc7214.jpg)
+
+# Tint
+Another type of data that can be added to every vertex is a color information. This can be used by blocks to create multiple variants without requiring many textures (see the checkerboard block below). Additionally, blocks can let the world decide a tint for them, this can be used to have different colors of plants.
+
+![Checkerboard](https://user-images.githubusercontent.com/49759783/83679731-29c11b00-a5e0-11ea-878e-3c9627816072.png)
+![Grass colors](https://user-images.githubusercontent.com/49759783/83679777-3e051800-a5e0-11ea-9e1c-d7ecc0ab5333.png)
