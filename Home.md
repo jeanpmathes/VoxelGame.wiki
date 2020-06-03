@@ -9,3 +9,7 @@ Welcome to the VoxelGame wiki!
 [1.0.0](https://github.com/pershingthesecond/VoxelGame/wiki/The-First-Release) The First Release
 
 [1.1.0](https://github.com/pershingthesecond/VoxelGame/wiki/The-World-Update) The World Update
+
+# Technical Descriptions
+
+[Development](https://github.com/pershingthesecond/VoxelGame/wiki/Section-Buffers)
