@@ -4,9 +4,9 @@ This page lists the buffers used to render a section and describes how the data 
 ## Simple Buffer
 The simple buffer is meant for full blocks where each side can be rendered separately.
 
-`int: uv-- ---- ---n nnxx xxxx yyyy yyzz zzzz (uv: texture coords; n: normal; xyz: position)`
+`int: uuuu uvvv vv-- --xx xxxx yyyy yyzz zzzz (uv: texture coords; xyz: position)`
 
-`int: tttt tttt t--- ---- ---- iiii iiii iiii (t: tint; i: texture index)`
+`int: tttt tttt t--n nn-- ---- iiii iiii iiii (t: tint; n: normal; i: texture index)`
 
 ## Complex Buffer
 This buffer is used for blocks that are always rendered completly.
