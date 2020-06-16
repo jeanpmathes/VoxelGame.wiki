@@ -93,3 +93,14 @@ Another type of data that can be added to every vertex is a color information. T
 
 ![Checkerboard](https://user-images.githubusercontent.com/49759783/83679731-29c11b00-a5e0-11ea-878e-3c9627816072.png)
 ![Grass colors](https://user-images.githubusercontent.com/49759783/83679777-3e051800-a5e0-11ea-9e1c-d7ecc0ab5333.png)
+
+# Compacted Meshing
+The current meshing algorithm produces very inefficient meshes, which becomes obvious when seeing the wireframe version of it:
+
+![Inefficient](https://user-images.githubusercontent.com/49759783/84771112-22830f80-afd9-11ea-90bb-bf090decabf7.png)
+
+But luckily, there is a solution to this - many greedy meshing implementations can be found online. The core idea is to combine multiple faces or block sides into larger sides. One possible way to achieve this is to go through the section in rows, always checking if the current face can be combined with the previous face in the last row. Then it can be checked if the resulting face can be combined with any face in the previous row, that was already completly meshed. To simplify storing all faces, a system similar to a linked list can be used. The final result looks like this:
+
+![Compacted](https://user-images.githubusercontent.com/49759783/84772031-a4c00380-afda-11ea-92c5-b5efa910897e.png)
+
+While this type of meshing is a little bit slower than the previous type, the resulting require less space.
