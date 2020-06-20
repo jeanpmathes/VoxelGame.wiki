@@ -17,3 +17,5 @@ The controls for the game are listed [here](https://github.com/pershingthesecond
 [Section Buffers](https://github.com/pershingthesecond/VoxelGame/wiki/Section-Buffers)
 
 [Block Texture Alpha](https://github.com/pershingthesecond/VoxelGame/wiki/Block-Texture-Alpha)
+
+[Section Data](https://github.com/pershingthesecond/VoxelGame/wiki/Section-Data)
