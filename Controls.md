@@ -6,7 +6,7 @@
 
 - Classical movement using _WASD_, hold _LEFT SHIFT_ to sprint
 - Press _SPACE_ to jump
-- Use the mouse to look around
+- Use the mouse to look around. The sensitivity can be changed in the config file.
 
 # Building
 
