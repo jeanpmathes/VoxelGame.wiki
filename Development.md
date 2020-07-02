@@ -104,3 +104,6 @@ But luckily, there is a solution to this - many greedy meshing implementations c
 ![Compacted](https://user-images.githubusercontent.com/49759783/84772031-a4c00380-afda-11ea-92c5-b5efa910897e.png)
 
 While this type of meshing is a little bit slower than the previous type, the resulting require less space.
+
+# Interacting
+Blocks like doors, gates, ... are only useful if there is a way to interact with them, so adding interactions is an important step. Whenever the player presses the interaction button, it is checked if the targeted block allows interactions - if it does, the method is called.
