@@ -19,3 +19,5 @@ The controls for the game are listed [here](https://github.com/pershingthesecond
 [Block Texture Alpha](https://github.com/pershingthesecond/VoxelGame/wiki/Block-Texture-Alpha)
 
 [Section Data](https://github.com/pershingthesecond/VoxelGame/wiki/Section-Data)
+
+[Texture Units](https://github.com/pershingthesecond/VoxelGame/wiki/Texture-Units)
