@@ -1,19 +1,19 @@
 # General
 
-- Press _ESC_ to save and close the game.
+- Press <kbd>ESC</kbd> to save and close the game.
 
 # Movement
 
-- Classical movement using _WASD_, hold _LEFT SHIFT_ to sprint.
-- Press _SPACE_ to jump.
-- Use the mouse to look around. The sensitivity can be changed in the config file.
+- Classical movement using <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd>, hold <kbd>LEFT SHIFT</kbd> to sprint.
+- Press <kbd>SPACE</kbd> to jump.
+- Use the mouse to look around. The sensitivity can be changed in the config file, but currently the mouse movement is a bit strange.
 
 # World Interaction
 
 - Use _Left Mouse Button_ to destroy blocks and _Right Mouse Button_ to place them.
-- Some blocks allow to interact with them by clicking _Right Mouse Button_. To place a block instead of interacting, hold the _LEFT CTRL_ button.
-- Press _Num +_ and _Num -_ to cycle through all available blocks.
+- Some blocks allow to interact with them by clicking _Right Mouse Button_. To place a block instead of interacting, hold the <kbd>LEFT CTRL</kbd> button.
+- Press <kbd>Num +</kbd> and <kbd>Num -</kbd> to cycle through all available blocks.
 
 # Debug
 
-- Press _K_ to switch to Wireframe Mode.
+- Press <kbd>K</kbd> to switch to Wireframe Mode.
