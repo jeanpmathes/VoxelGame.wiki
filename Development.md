@@ -107,3 +107,6 @@ While this type of meshing is a little bit slower than the previous type, the re
 
 # Interacting
 Blocks like doors, gates, ... are only useful if there is a way to interact with them, so adding interactions is an important step. Whenever the player presses the interaction button, it is checked if the targeted block allows interactions - if it does, the method is called.
+
+# Animated Textures
+There are multiple possible ways of animating textures. One is to switch the image data on the GPU every frame so that the rendered texture changes. Another, simpler method is to have multiple textures and let the shader loop over them.
