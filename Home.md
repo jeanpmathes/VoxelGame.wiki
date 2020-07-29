@@ -8,11 +8,11 @@ The controls for the game are listed [here](https://github.com/pershingthesecond
 
 # Versions
 
-[1.0.0](https://github.com/pershingthesecond/VoxelGame/wiki/The-First-Release) The First Release
-
-[1.1.0](https://github.com/pershingthesecond/VoxelGame/wiki/The-World-Update) The World Update
-
-[1.2.0](https://github.com/pershingthesecond/VoxelGame/wiki/The-Block-Update) The Block Update
+| Version | Name | Notes |
+| :---: | :---: | :---: |
+| [1.0.0](https://github.com/pershingthesecond/VoxelGame/wiki/The-First-Release) | The First Release | - |
+| [1.1.0](https://github.com/pershingthesecond/VoxelGame/wiki/The-World-Update) | The World Update | Worlds not backwards-compatible. |
+| [1.2.0](https://github.com/pershingthesecond/VoxelGame/wiki/The-Block-Update) | The Block Update | Worlds not backwards-compatible. |
 
 # Technical Descriptions
 
