@@ -12,6 +12,8 @@ The controls for the game are listed [here](https://github.com/pershingthesecond
 
 [1.1.0](https://github.com/pershingthesecond/VoxelGame/wiki/The-World-Update) The World Update
 
+[1.2.0](https://github.com/pershingthesecond/VoxelGame/wiki/The-Block-Update) The Block Update
+
 # Technical Descriptions
 
 [Section Buffers](https://github.com/pershingthesecond/VoxelGame/wiki/Section-Buffers)
