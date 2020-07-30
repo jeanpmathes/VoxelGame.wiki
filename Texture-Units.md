@@ -1,10 +1,12 @@
 # Texture Units
 This article describes which texture units are used for what purpose.
 
-- 0 : ---
-- 1 : Block Textures
-- 2 : Block Textures
-- 3 : reserved
-- 4 : reserved
-- 5 : reserved
-- 6 : Crosshair Texture
+| I | Use |
+| :-: | :--- |
+| 0 | --- |
+| 1 | Block Textures |
+| 2 | Block Textures |
+| 3 | Block Textures |
+| 4 | Block Textures |
+| 5 | reserved |
+| 6 | Crosshair Texture |
