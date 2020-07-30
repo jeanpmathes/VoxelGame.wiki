@@ -6,7 +6,9 @@ The simple buffer is meant for full blocks where each side can be rendered separ
 
 `int: uvll lllh hhhh --xx xxxx yyyy yyzz zzzz (uv: texture coords; hl: texture repetition; xyz: position)`
 
-`int: tttt tttt t--n nn-a ---- iiii iiii iiii (t: tint; n: normal; a: animated; i: texture index)`
+`int: tttt tttt t--n nn-a ---i iiii iiii iiii (t: tint; n: normal; a: animated; i: texture index)`
+
+❗ The bit before the texture index should not be used, so it is available in case the texture index range is expanded. Furthermore, the remaining five bit in the lower may be used in combination with temperature.
 
 ## Complex Buffer
 This buffer is used for blocks that are always rendered completly.
@@ -19,4 +21,6 @@ This buffer is used for blocks that are always rendered completly.
 
 `int: nnnn nooo oopp ppp- ---- --uu uuuv vvvv (nop: normal; uv: texture coords)`
 
-`int: tttt tttt t--- ---a ---- iiii iiii iiii (t: tint; a: animated; i: texture index)`
+`int: tttt tttt t--- ---a ---i iiii iiii iiii (t: tint; a: animated; i: texture index)`
+
+❗ The bit before the texture index should not be used, so it is available in case the texture index range is expanded.
