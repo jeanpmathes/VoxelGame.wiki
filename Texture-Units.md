@@ -8,5 +8,5 @@ This article describes which texture units are used for what purpose.
 | 2 | Block Textures |
 | 3 | Block Textures |
 | 4 | Block Textures |
-| 5 | reserved |
+| 5 | Liquids |
 | 6 | Crosshair Texture |
