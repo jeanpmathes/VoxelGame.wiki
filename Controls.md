@@ -14,7 +14,7 @@
 - Use _Left Mouse Button_ to destroy blocks and _Right Mouse Button_ to place them.
 - Some blocks allow to interact with them by clicking _Right Mouse Button_. To place a block instead of interacting, hold the <kbd>LEFT CTRL</kbd> button.
 - Press <kbd>Num +</kbd> and <kbd>Num -</kbd> to cycle through all available blocks.
-- Press <kbd>R</lbd> to switch between block and liquid mode.
+- Press <kbd>R</kbd> to switch between block and liquid mode.
 
 # Debug
 
