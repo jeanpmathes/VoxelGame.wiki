@@ -1,6 +1,7 @@
 # General
 
 - Press <kbd>ESC</kbd> to save and close the game.
+- Press <kbd>F11</kbd> to switch between fullscreen and windowed.
 - Press <kbd>F12</kbd> to take a screenshot. It will be saved to _My Pictures > VoxelGame_.
 
 # Movement
