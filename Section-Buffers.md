@@ -30,6 +30,6 @@ This buffer is used for liquids.
 
 `int: ---- ---- ---- --xx xxxx eyyy yyzz zzzz (xyz: position; e: lower/upper end)`
 
-`int: tttt tttt t--- -nnn ---- dlll -iii iiii (t: tint; n: normal; d: direction, l: level, i: texture index)`
+`int: tttt tttt t--- -nnn ssss dlll -iii iiii (t: tint; n: normal; s: side height d: direction, l: level, i: texture index)`
 
-Every liquid has 4 different textures and there can only be 32 different liquids. This results in 128 different texture ids.
+The side height is a number from -1 to 7, but 1 is added so it fits into 4 bit. Every liquid has 4 different textures and there can only be 32 different liquids. This results in 128 different texture ids.
