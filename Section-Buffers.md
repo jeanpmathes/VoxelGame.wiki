@@ -24,3 +24,12 @@ This buffer is used for blocks that are always rendered completly.
 `int: tttt tttt t--- ---a ---i iiii iiii iiii (t: tint; a: animated; i: texture index)`
 
 ❗ The bit before the texture index should not be used, so it is available in case the texture index range is expanded.
+
+## Liquid Buffer
+This buffer is used for liquids.
+
+'int: ---- ---- ---- --xx xxxx eyyy yyzz zzzz (xyz: position; e: is uper end)'
+
+'int: tttt tttt t--- -nnn ---- dlll -iii iiii (t: tint; n: normal; d: direction, l: level, i: texture index)'
+
+Every liquid has 4 different textures and there can only be 32 different liquids. This results in 128 different texture ids.
