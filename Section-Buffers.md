@@ -28,8 +28,8 @@ This buffer is used for blocks that are always rendered completly.
 ## Liquid Buffer
 This buffer is used for liquids.
 
-`int: ---- ---- ---- --xx xxxx eyyy yyzz zzzz (xyz: position; e: lower/upper end)`
+`int: uv-- ---- ---- --xx xxxx eyyy yyzz zzzz (uv: texture coords; xyz: position; e: lower/upper end)`
 
-`int: tttt tttt t--- -nnn hhhh dlll siii iiii (t: tint; n: normal; h: side height d: direction, l: level, s: isStatic, i: texture index)`
+`int: tttt tttt t--- -nnn hhhh dlll siii iiii (t: tint; n: normal; h: side height; d: direction; l: level; s: isStatic; i: texture index)`
 
 The side height is a number from -1 to 7, but 1 is added so it fits into 4 bit. Every liquid has 4 different textures and there can only be 32 different liquids. This results in 128 different texture ids.
