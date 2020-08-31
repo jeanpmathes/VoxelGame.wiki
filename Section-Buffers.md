@@ -28,7 +28,7 @@ This buffer is used for blocks that are always rendered completly.
 ## Liquid Buffer
 This buffer is used for liquids.
 
-`int: uvll lllh hhhh --xx xxxx eyyy yyzz zzzz (uv: texture coords; xyz: position; e: lower/upper end)`
+`int: uvll lllh hhhh --xx xxxx eyyy yyzz zzzz (uv: texture coords; hl: texture repetition; xyz: position; e: lower/upper end)`
 
 `int: tttt tttt t--- -nnn hhhh dlll siii iiii (t: tint; n: normal; h: side height; d: direction; l: level; s: isStatic; i: texture index)`
 
