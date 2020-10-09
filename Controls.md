@@ -1,6 +1,6 @@
 # General
 
-- Press <kbd>ESC</kbd> to save and close the game.
+- Press <kbd>ESC</kbd> to save and return to the main menu.
 - Press <kbd>F11</kbd> to switch between fullscreen and windowed.
 - Press <kbd>F12</kbd> to take a screenshot. It will be saved to _My Pictures > VoxelGame_.
 
@@ -19,4 +19,5 @@
 
 # Debug
 
+- Press <kbd>J</kbd> to toggle the UI.
 - Press <kbd>K</kbd> to switch to Wireframe Mode.
