@@ -9,4 +9,8 @@ This article describes which texture units are used for what purpose.
 | 3 | Block Textures |
 | 4 | Block Textures |
 | 5 | Liquid Textures |
-| 6 | Crosshair Texture |
+| 6 | --- |
+| 7 | --- |
+| 8 | --- |
+| 9 | --- |
+| 10 | Crosshair Texture |
