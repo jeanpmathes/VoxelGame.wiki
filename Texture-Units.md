@@ -14,3 +14,13 @@ This article describes which texture units are used for what purpose.
 | 8 | --- |
 | 9 | --- |
 | 10 | Crosshair Texture |
+| 11 | --- |
+| 12 | --- |
+| 13 | --- |
+| 14 | --- |
+| 15 | --- |
+| 16 | --- |
+| 17 | --- |
+| 18 | --- |
+| 19 | --- |
+| 20 | Depth Texture |
