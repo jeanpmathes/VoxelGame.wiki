@@ -33,6 +33,8 @@ This buffer is used for blocks that are always rendered completly.
 
 Varying height blocks can have different heights and are a mix of simple and liquid buffers.
 
+❗ The bit before the texture index should not be used, so it is available in case the texture index range is expanded.
+
 ## Liquid Buffer
 This buffer is used for liquids.
 
