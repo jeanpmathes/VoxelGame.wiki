@@ -35,6 +35,24 @@ Varying height blocks can have different heights and are a mix of simple and liq
 
 ❗ The bit before the texture index should not be used, so it is available in case the texture index range is expanded.
 
+## Plants
+
+### Cross Plants
+
+`int: uv-- ---- ---- --xx xxxx eyyy yyzz zzzz (uv: texture coords; xyz: position; e: lower/upper end)`
+
+`int: tttt tttt t-lh ---- ---i iiii iiii iiii (t: tint; l: lowered; h: height; i: texture index)`
+
+❗ The bit before the texture index should not be used, so it is available in case the texture index range is expanded.
+
+### Crop Plants
+
+`int: uv-- -oss ---- --xx xxxx eyyy yyzz zzzz (uv: texture coords; o: orientation; s: shift, xyz: position; e: lower/upper end)`
+
+`int: tttt tttt t-lh --cc ---i iiii iiii iiii (t: tint; l: lowered; h: height; c: crop type; i: texture index)`
+
+❗ The bit before the texture index should not be used, so it is available in case the texture index range is expanded.
+
 ## Liquid Buffer
 This buffer is used for liquids.
 
