@@ -41,7 +41,7 @@ Varying height blocks can have different heights and are a mix of simple and liq
 
 `int: uv-o ---- ---- --xx xxxx yyyy yyzz zzzz (uv: texture coords; o: orientation; xyz: position;)`
 
-`int: tttt tttt t-lh ---- ---i iiii iiii iiii (t: tint; l: lowered; h: height; i: texture index)`
+`int: tttt tttt tulh ---- ---i iiii iiii iiii (t: tint; u: has upper, l: lowered; h: height; i: texture index)`
 
 ❗ The bit before the texture index should not be used, so it is available in case the texture index range is expanded.
 
