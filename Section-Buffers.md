@@ -4,7 +4,7 @@ This page lists the buffers used to render a section and describes how the data 
 ## Simple Buffer
 The simple buffer is meant for full blocks where each side can be rendered separately.
 
-`int: uvll lllh hhhh --xx xxxx yyyy yyzz zzzz (uv: texture coords; hl: texture repetition; xyz: position)`
+`int: uv-- llll hhhh ---- -xxx xxyy yyyz zzzz (uv: texture coords; hl: texture repetition; xyz: position)`
 
 `int: tttt tttt t--n nn-a ---i iiii iiii iiii (t: tint; n: normal; a: animated; i: texture index)`
 
@@ -27,7 +27,7 @@ This buffer is used for blocks that are always rendered completly.
 
 ## Varying Height Block
 
-`int: uvll lllh hhhh --xx xxxx eyyy yyzz zzzz (uv: texture coords; hl: texture repetition; xyz: position; e: lower/upper end)`
+`int: uv-- llll hhhh ---- -xxx xxey yyyz zzzz (uv: texture coords; hl: texture repetition; xyz: position; e: lower/upper end)`
 
 `int: tttt tttt tnnn hhhh ---i iiii iiii iiii (t: tint; n: normal; h: height; i: texture index)`
 
@@ -39,7 +39,7 @@ Varying height blocks can have different heights and are a mix of simple and liq
 
 ### Cross Plants
 
-`int: uv-o ---- ---- --xx xxxx yyyy yyzz zzzz (uv: texture coords; o: orientation; xyz: position;)`
+`int: uv-o ---- ---- ---- -xxx xxyy yyyz zzzz (uv: texture coords; o: orientation; xyz: position;)`
 
 `int: tttt tttt tulh ---- ---i iiii iiii iiii (t: tint; u: has upper; l: lowered; h: height; i: texture index)`
 
@@ -47,16 +47,16 @@ Varying height blocks can have different heights and are a mix of simple and liq
 
 ### Crop Plants
 
-`int: uv-- -oss ---- --xx xxxx yyyy yyzz zzzz (uv: texture coords; o: orientation; s: shift, xyz: position)`
+`int: uv-- -oss ---- ---- -xxx xxyy yyyz zzzz (uv: texture coords; o: orientation; s: shift, xyz: position)`
 
 `int: tttt tttt tulh ---c ---i iiii iiii iiii (t: tint; u: has upper; l: lowered; h: height; c: crop type; i: texture index)`
 
 ❗ The bit before the texture index should not be used, so it is available in case the texture index range is expanded.
 
 ## Liquid Buffer
-This buffer is used for liquids.
+This buffer layout is used for both liquids.
 
-`int: uvll lllh hhhh --xx xxxx eyyy yyzz zzzz (uv: texture coords; hl: texture repetition; xyz: position; e: lower/upper end)`
+`int: uv-- llll hhhh ---- -xxx xxey yyyz zzzz (uv: texture coords; hl: texture repetition; xyz: position; e: lower/upper end)`
 
 `int: int: tttt tttt t--- -nnn hhhh dlll siii iiii (t: tint; n: normal; h: side height; d: direction; l: level; s: isStatic; i: texture index)`
 
