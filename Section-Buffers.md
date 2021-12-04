@@ -47,7 +47,7 @@ Varying height blocks can have different heights and are a mix of simple and liq
 
 ### Crop Plants
 
-`int: uv-- -oss ---- ---- -xxx xxyy yyyz zzzz (uv: texture coords; o: orientation; s: shift, xyz: position)`
+`int: o--- ssss ---- ---- -xxx xxyy yyyz zzzz (o: orientation; s: shift, xyz: position)`
 
 `int: tttt tttt tulh ---c ---i iiii iiii iiii (t: tint; u: has upper; l: lowered; h: height; c: crop type; i: texture index)`
 
