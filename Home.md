@@ -13,6 +13,7 @@ The controls for the game are listed [here](https://github.com/pershingthesecond
 | [1.0.0](https://github.com/pershingthesecond/VoxelGame/wiki/The-First-Release) | The First Release | - |
 | [1.1.0](https://github.com/pershingthesecond/VoxelGame/wiki/The-World-Update) | The World Update | Worlds not backwards-compatible. |
 | [1.2.0](https://github.com/pershingthesecond/VoxelGame/wiki/The-Block-Update) | The Block Update | Worlds not backwards-compatible. |
+| [1.3.0](https://github.com/pershingthesecond/VoxelGame/wiki/The-Water-Update) | The Water Update | Worlds not backwards-compatible. |
 
 # Technical Descriptions
 
