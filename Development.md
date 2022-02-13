@@ -111,5 +111,5 @@ Blocks like doors, gates, ... are only useful if there is a way to interact with
 # Animated Textures
 There are multiple possible ways of animating textures. One is to switch the image data on the GPU every frame so that the rendered texture changes. Another, simpler method is to have multiple textures and let the shader loop over them.
 
-# Liquids
-Adding liquids requires some new systems, including a way to schedule updates and the capability to render trancparency. Trancparency can be simplified by making it order-independent, for that everything opaque is rendered first and after that everything that is transparent is rendered, without writing to the z-buffer. The liquid simulations did not introduce much of a performance impact, but the constant remeshing when liquids flow is very noticeable.
+# Fluids
+Adding fluids requires some new systems, including a way to schedule updates and the capability to render trancparency. Trancparency can be simplified by making it order-independent, for that everything opaque is rendered first and after that everything that is transparent is rendered, without writing to the z-buffer. The fluid simulations did not introduce much of a performance impact, but the constant remeshing when fluids flow is very noticeable.
