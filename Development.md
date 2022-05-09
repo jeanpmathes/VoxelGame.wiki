@@ -113,3 +113,6 @@ There are multiple possible ways of animating textures. One is to switch the ima
 
 # Fluids
 Adding fluids requires some new systems, including a way to schedule updates and the capability to render trancparency. Trancparency can be simplified by making it order-independent, for that everything opaque is rendered first and after that everything that is transparent is rendered, without writing to the z-buffer. The fluid simulations did not introduce much of a performance impact, but the constant remeshing when fluids flow is very noticeable. More about fluids can be found [here](https://github.com/pershingthesecond/VoxelGame/wiki/Fluids).
+
+# Cubic Chunks
+Instead of using large columns as chunks, they could also be cubes. This allows a much higher world, just as explorable on the vertical axis as it is horizontally. The switch to a cubic chunk system itself is not too complex, but introduces some problems wich have yet to be fixed. The main difficulty is an increased frequency of chunk load/store operations. Furthermore, mountains and valleys are no longer completly visible, as the top/bottom chunks are not active.
