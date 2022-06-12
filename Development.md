@@ -116,3 +116,6 @@ Adding fluids requires some new systems, including a way to schedule updates and
 
 # Cubic Chunks
 Instead of using large columns as chunks, they could also be cubes. This allows a much higher world, just as explorable on the vertical axis as it is horizontally. The switch to a cubic chunk system itself is not too complex, but introduces some problems wich have yet to be fixed. The main difficulty is an increased frequency of chunk load/store operations. Furthermore, mountains and valleys are no longer completly visible, as the top/bottom chunks are not active.
+
+# Numerical Limits
+Add far positions (e.g. 50 million blocks out), many of the game systems begin to fail. This is related to the floating-point inaccuracies. For mitigation, double-precision floats can be used, altough this only pushes away the problem into an area where it can be ignored. As shaders favor single-rpecision floats, some critical calculations can be moved from the shader into standard game code.
