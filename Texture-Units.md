@@ -24,3 +24,4 @@ This article describes which texture units are used for what purpose.
 | 18 | --- |
 | 19 | --- |
 | 20 | Depth Texture |
+| 21 | Color Texture |
