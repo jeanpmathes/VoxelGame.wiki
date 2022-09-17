@@ -25,3 +25,5 @@ This article describes which texture units are used for what purpose.
 | 19 | --- |
 | 20 | Depth Texture |
 | 21 | Color Texture |
+| 22 | Accumulation Texture |
+| 23 | Revealage Texture |
