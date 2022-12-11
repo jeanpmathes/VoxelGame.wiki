@@ -37,7 +37,7 @@ Sine:
 ![Sine C](https://user-images.githubusercontent.com/49759783/74866657-82cbb280-5353-11ea-9c93-3b2bc45dd827.png)
 
 # Using Noise
-Because simple mathematical functions do not really create great worlds, it is better to use noise functions like perlin noise. The worlds still look boring, but offer mountains, empty lakes and caves. The noise functions are called very often, which masively increases load times. Because of that the method generating a single block is replaced by a method that generates an entire column of blocks.
+Because simple mathematical functions do not really create great worlds, it is better to use noise functions like perlin noise. The worlds still look boring, but offers mountains, empty lakes and caves. The noise functions are called very often, which masively increases load times. Because of that the method generating a single block is replaced by a method that generates an entire column of blocks.
 ![Cave](https://user-images.githubusercontent.com/49759783/74980397-ac0e4080-5430-11ea-9786-96a835a5629b.png)
 ![A new world](https://user-images.githubusercontent.com/49759783/74980407-ae709a80-5430-11ea-8397-938a60c2f74a.png)
 
@@ -46,6 +46,7 @@ Physics and collisions are important elements of nearly every game. The physics 
 
 # Block Selection
 Before destroying or placing blocks, the location for destroying/placing has to be selected first. For this, all blocks that are on a ray are selected using a voxel traversal algorithm and then it is checked if the bounding box of the ray intersects the block.
+
 ![Selected Block](https://user-images.githubusercontent.com/49759783/76685974-2b4df900-6618-11ea-9ee6-f46b283839bd.png)
 
 This also works for blocks with unusual bounding boxes.
@@ -119,3 +120,14 @@ Instead of using large columns as chunks, they could also be cubes. This allows 
 
 # Numerical Limits
 Add far positions (e.g. 50 million blocks out), many of the game systems begin to fail. This is related to the floating-point inaccuracies. For mitigation, double-precision floats can be used, altough this only pushes away the problem into an area where it can be ignored. As shaders favor single-rpecision floats, some critical calculations can be moved from the shader into standard game code.
+
+# Better World Generation
+
+To improve the world generation, it needs to become more complex. Different noise functions, biomes, interpolation between them, ...
+All of this creates a basic surface, but decorations like trees are still missing.
+There are many ways of adding them, for VoxelGame the following is used:
+After a chunk and enough neighbours are generated, the touching parts of the chunks can be decorated without problems. 
+Because multipe sections are decorated together, structures that overlap multiple sections can be handled with ease.
+One drawback of the specific implementation is that the generation is not deterministic, meaning that the order of chunk activation can change the decoration outcome.
+
+![cacti](https://user-images.githubusercontent.com/49759783/206923220-a8e44ec6-2bd2-4362-9e02-09cc10a31c69.png)
