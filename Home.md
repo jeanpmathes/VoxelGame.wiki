@@ -1,6 +1,6 @@
 Welcome to the VoxelGame wiki!
 
-The controls for the game are listed [here](https://github.com/pershingthesecond/VoxelGame/wiki/Controls).
+The controls for the game are listed in the manual.
 
 # Development
 
