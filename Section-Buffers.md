@@ -53,11 +53,11 @@ Varying height blocks can have different heights and are a mix of simple and liq
 
 ❗ The bit before the texture index should not be used, so it is available in case the texture index range is expanded.
 
-## Liquid Buffer
-This buffer layout is used for both liquids.
+## Fluid Buffer
+This buffer layout is used for both fluid types.
 
 `int: uv-- llll hhhh ---- -xxx xxey yyyz zzzz (uv: texture coords; hl: texture repetition; xyz: position; e: lower/upper end)`
 
 `int: int: tttt tttt t--- -nnn hhhh dlll siii iiii (t: tint; n: normal; h: side height; d: direction; l: level; s: isStatic; i: texture index)`
 
-The side height is a number from -1 to 7, but 1 is added so it fits into 4 bit. Every liquid has 4 different textures and there can only be 32 different liquids. This results in 128 different texture ids.
+The side height is a number from -1 to 7, but 1 is added so it fits into 4 bit. Every liquid has 4 different textures and there can only be 32 different fluids. This results in 128 different texture ids.
