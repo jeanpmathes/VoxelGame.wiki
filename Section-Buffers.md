@@ -1,4 +1,3 @@
-# Section Buffers
 This page lists the buffers used to render a section and describes how the data in these buffers is formatted. Each quad has four integers associated with it, which are spread over the vertices of that quad.
 
 # Legacy
