@@ -3,9 +3,9 @@ This page lists the buffers used to render a section and describes how the data 
 ## Simple Buffer
 The simple buffer is meant for full blocks where each side can be rendered separately.
 
-`int: uv-- ---- llll hhhh ---i iiii iiii iiii (uv: texture coords; hl: texture repetition; i: texture index)` \
+`int: uv-- ---- ---- ---- ---i iiii iiii iiii (uv: texture coords; i: texture index)` \
 `int: tttt tttt t--- ---- ---- ---- ---- ---a (t: tint; a: animated)` \
-`int: ---- ---- ---- ---- ---- ---- ---- ---- (not used)` \
+`int: ---- ---- ---- ---- ---- ---- llll hhhh (hl: texture repetition)` \
 `int: ---- ---- ---- ---- ---- ---- ---- ---- (not used)` 
 
 # Legacy
