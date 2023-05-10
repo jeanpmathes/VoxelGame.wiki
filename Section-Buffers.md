@@ -4,7 +4,7 @@ This page lists the buffers used to render a section and describes how the data 
 The simple buffer is meant for full blocks where each side can be rendered separately.
 
 `int: ---- ---- ---- ---- ---i iiii iiii iiii (i: texture index)` \
-`int: tttt tttt t--- ---- ---- ---- ---- ---a (t: tint; a: animated)` \
+`int: tttt tttt t--- ---- ---- ---- ---- --ra (t: tint; r: rotate texture; a: animated)` \
 `int: ---- ---- ---- ---- ---- ---- llll hhhh (hl: texture repetition)` \
 `int: ---- ---- ---- ---- ---- ---- ---- ---- (not used)` 
 
