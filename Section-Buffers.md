@@ -1,7 +1,9 @@
 This page lists the buffers used to render a section and describes how the data in these buffers is formatted. Each quad has four integers associated with it, which are spread over the vertices of that quad.
 
-## Simple Buffer
-The simple buffer is meant for full blocks where each side can be rendered separately.
+## Basic Buffer
+The basic buffer is meant for all blocks that consist just out of quads.
+Simple blocks where each block completly fills out a block space are placed in this buffer.
+This buffer exsits twice per section, one instance for opaque parts and one instance for transparent parts.
 
 `int: ---- ---- ---- ---- ---i iiii iiii iiii (i: texture index)` \
 `int: tttt tttt t--- ---- ---- ---- ---- --ra (t: tint; r: rotate texture; a: animated)` \
