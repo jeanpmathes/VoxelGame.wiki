@@ -7,8 +7,8 @@ This buffer exsits twice per section, one instance for opaque parts and one inst
 
 `int: ---- ---- ---- ---- ---i iiii iiii iiii (i: texture index)` \
 `int: tttt tttt t--- ---- ---- ---- ---- --ra (t: tint; r: rotate texture; a: animated)` \
-`int: cccc cccc cccc cccc c--- ---- llll hhhh (c: x components of UV in base17; hl: texture repetition)` \
-`int: cccc cccc cccc cccc c--- ---- ---- ---- (c: y components of UV in base17)` 
+`int: cccc cccc cccc cccc c--- ---- llll hhhh (c: u components of UV in base17; hl: texture repetition)` \
+`int: cccc cccc cccc cccc c--- ---- ---- ---- (c: v components of UV in base17)` 
 
 For the UV coordinates base17 is used as each component is in the range [0, 1] which is mapped to [0, 16].
 
