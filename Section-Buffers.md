@@ -7,7 +7,7 @@ This buffer exsits twice per section, one instance for opaque parts and one inst
 
 `int: ---- ---- ---- ---- ---i iiii iiii iiii (i: texture index)` \
 `int: tttt tttt t--- ---- ---- ---- ---- --ra (t: tint; r: rotate texture; a: animated)` \
-`int: ---- ---- ---- ---- ---- ---- llll hhhh (hl: texture repetition)` \
+`int: ---- ssss sttt ttuu uuuv vvvv llll hhhh (st: min texture coordinates; uv: max texture coordinates, hl: texture repetition)` \
 `int: ---- ---- ---- ---- ---- ---- ---- ---- (not used)` 
 
 # Legacy
