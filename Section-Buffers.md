@@ -18,7 +18,7 @@ The foliage buffer is for all plant blocks that use custom ray intersections.
 This buffer is filled with AABBs, where each AABB has four uint associated with it.
 
 `int: ---- ---- ---- ---- ---i iiii iiii iiii (i: texture index)` \
-`int: tttt tttt t--- ---- ---- ---- ---- ---a (t: tint; r: rotate texture; a: animated)` \
+`int: tttt tttt t--- ---- ---- ---- ---- ---- (t: tint; r: rotate texture; a: animated)` \
 `int: ---- ---- ---- ---- ---- ---- ---- --mm (m: mesh type)` \
 `int: ---- ---- ---- ---- ---- ---- ---- ---- (not used)`
 
