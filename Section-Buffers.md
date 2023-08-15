@@ -19,7 +19,7 @@ Each quad has four uint associated with it, which are spread over the vertices o
 Simple blocks where each block completly fills out a block space are placed in this buffer.
 
 `int: ---- ---- ---- ---- ---i iiii iiii iiii (i: texture index)` \
-`int: tttt tttt t--- ---- ---- ---- ---- ---- (t: tint; r: rotate texture; a: animated)` \
+`int: tttt tttt t--- ---- ---- ---- ---- --ra (t: tint; r: rotate texture; a: animated)` \
 `int: uuuu uuuu uuuu uuuu u--- ---- ---- --du (u: u components of UV in base17; d: double size; u: upper part)` \
 `int: vvvv vvvv vvvv vvvv v--- ---- ---- ---- ([not used](v: v components of UV in base17))`
 
