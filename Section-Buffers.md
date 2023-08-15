@@ -14,12 +14,13 @@ This buffer exsits twice per section, one instance for opaque parts and one inst
 For the UV coordinates base17 is used as each component is in the range [0, 1] which is mapped to [0, 16].
 
 ## Foliage Buffer
-The foliage buffer is for all plant blocks that use custom ray intersections.
-This buffer is filled with AABBs, where each AABB has four uint associated with it.
+The foliage buffer is for all plant blocks that use foliage animations.
+Each quad has four uint associated with it, which are spread over the vertices of that quad.
+Simple blocks where each block completly fills out a block space are placed in this buffer.
 
 `int: ---- ---- ---- ---- ---i iiii iiii iiii (i: texture index)` \
 `int: tttt tttt t--- ---- ---- ---- ---- ---- (t: tint; r: rotate texture; a: animated)` \
-`int: ---- ---- ---- ---- ---- ---- ---- --mm (m: mesh type)` \
+`int: ---- ---- ---- ---- ---- ---- ---- --du (d: double size; u: upper part)` \
 `int: ---- ---- ---- ---- ---- ---- ---- ---- (not used)`
 
 # Legacy
