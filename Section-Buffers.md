@@ -20,8 +20,8 @@ Simple blocks where each block completly fills out a block space are placed in t
 
 `int: ---- ---- ---- ---- ---i iiii iiii iiii (i: texture index)` \
 `int: tttt tttt t--- ---- ---- ---- ---- ---- (t: tint; r: rotate texture; a: animated)` \
-`int: ---- ---- ---- ---- ---- ---- ---- --du (d: double size; u: upper part)` \
-`int: ---- ---- ---- ---- ---- ---- ---- ---- (not used)`
+`int: uuuu uuuu uuuu uuuu u--- ---- ---- --du (u: u components of UV in base17; d: double size; u: upper part)` \
+`int: vvvv vvvv vvvv vvvv v--- ---- ---- ---- ([not used](v: v components of UV in base17))`
 
 # Legacy
 
