@@ -27,7 +27,6 @@ Simple blocks where each block completly fills out a block space are placed in t
 ## Fluid Buffer
 The fluid buffer is meant for the fluids.
 Each quad has four uint associated with it, which are spread over the vertices of that quad.
-This buffer exsits twice per section, one instance for opaque parts and one instance for transparent parts.
 
 `int: ---- ---- ---- ---- ---i iiii iiii iiii (i: texture index)` \
 `int: tttt tttt t--- ---- ---- ---- ---- --ra (t: tint; r: rotate texture; a: animated)` \
