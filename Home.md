@@ -24,3 +24,5 @@ The controls for the game are listed in the manual.
 [Section Data](https://github.com/pershingthesecond/VoxelGame/wiki/Section-Data)
 
 [Texture Units](https://github.com/pershingthesecond/VoxelGame/wiki/Texture-Units)
+
+[Space Pipeline](https://github.com/jeanpmathes/VoxelGame/wiki/Space-Pipeline-Shader-Resources)
