@@ -9,9 +9,10 @@ The compute resources are used for animation and raytracing.
 | reg | space0 |
 | --- | --- |
 | 0 | camera |
-| 1 | global constants |
-| 2 | material constants (local) |
-| 3+ | instance constants |
+| 1 | custom data |
+| 2 | global constants |
+| 3 | material constants (local) |
+| 4+ | instance constants |
 
 ## SRV 
 
