@@ -26,5 +26,6 @@ The compute resources are used for animation and raytracing.
 
 | reg | space0 | space1 | space2 | space3+ |
 | --- | --- | --- | --- | --- |
-| 0 | output texture | - | - | animation dst |
-| 1+ | - | - | - | animation dst |
+| 0 | color output | - | - | animation dst |
+| 1 | depth output | - | - | animation dst |
+| 2+ | - | - | - | animation dst |
