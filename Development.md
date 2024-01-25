@@ -113,7 +113,13 @@ Blocks like doors, gates, ... are only useful if there is a way to interact with
 There are multiple possible ways of animating textures. One is to switch the image data on the GPU every frame so that the rendered texture changes. Another, simpler method is to have multiple textures and let the shader loop over them.
 
 # Fluids
-Adding fluids requires some new systems, including a way to schedule updates and the capability to render trancparency. Trancparency can be simplified by making it order-independent (OIT). The blended OIT approach used here is explained in [this](https://learnopengl.com/Guest-Articles/2020/OIT/Weighted-Blended) article. The basic idea is to first render everything opaque and then to accumulate all color of transparent surfaces. The fluid simulations did not introduce much of a performance impact, but the constant remeshing when fluids flow is very noticeable. More about fluids can be found [here](https://github.com/pershingthesecond/VoxelGame/wiki/Fluids).
+Adding fluids requires some new systems, including a way to schedule updates and the capability to render trancparency. Trancparency can be simplified by making it order-independent (OIT). The blended OIT approach used here is explained in [this](https://learnopengl.com/Guest-Articles/2020/OIT/Weighted-Blended) article. The basic idea is to first render everything opaque and then to accumulate all color of transparent surfaces. The fluid simulations did not introduce much of a performance impact, but the constant remeshing when fluids flow is very noticeable.
+
+Fluids are a different concept as blocks, and can exist at the same place as a block. Fluids have two properties: their density, which decides if they flow up or down, and their viscosity controlling the flow speed.
+
+Every position in the world can hold one fluid in eight different levels. Fluids follow some simple flow rules, that simulate basic fluid behaviour. However, the flow is not physically accurate, as pressure and similar effects are not taken into account.
+
+The game allows 31 different fluids. For every pair of fluids, different contact actions can be defined. All blocks can decide whether to allow liquid inflow or outflow.
 
 # Cubic Chunks
 Instead of using large columns as chunks, they could also be cubes. This allows a much higher world, just as explorable on the vertical axis as it is horizontally. The switch to a cubic chunk system itself is not too complex, but introduces some problems wich have yet to be fixed. The main difficulty is an increased frequency of chunk load/store operations. Furthermore, mountains and valleys are no longer completly visible, as the top/bottom chunks are not active.
