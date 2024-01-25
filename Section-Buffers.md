@@ -7,7 +7,7 @@ Their meaning is:
 | - | - |
 | a | animated |
 | r | rotated |
-| s | receives shadow |
+| s | receives **no** shadow |
 
 For the UV coordinates base17 is used as each component is in the range [0, 1] which is mapped to [0, 16].
 
