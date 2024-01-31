@@ -1,5 +1,28 @@
 The space pipeline does animation, raytracing and rasterization on the same data. For this, many resources are bound. 
 
+# Graphics Resources
+
+The graphics resources are used for effect rendering.
+Effects are drawn after raytracing is complete and use rasterization.
+
+| reg | space0 | space1 |
+| --- | --- | --- |
+| 0 | custom data | time |
+| 1 | instance data | - |
+
+## SRV 
+
+| reg | space0 |
+| --- | --- |
+| 0 | RT color output |
+| 1 | RT depth output |
+
+## UAV
+
+| reg | space0 |
+| --- | --- |
+| 0 | - |
+
 # Compute Resources 
 
 The compute resources are used for animation and raytracing.
