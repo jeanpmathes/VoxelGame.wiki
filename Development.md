@@ -137,3 +137,7 @@ Because multipe sections are decorated together, structures that overlap multipl
 One drawback of the specific implementation is that the generation is not deterministic, meaning that the order of chunk activation can change the decoration outcome.
 
 ![cacti](https://user-images.githubusercontent.com/49759783/206923220-a8e44ec6-2bd2-4362-9e02-09cc10a31c69.png)
+
+# Modern Rendering API
+
+Until now, the game used OpenGL to render everything. This is perfectly fine for such a project, but to use modern developments like hardware-accelerated ray tracing a different API is needed. Two options can be considered here: Vulkan and DirectX. Vulkan is cross-platform, while DirectX is created by Microsoft. As Windows is the only supported OS for this game anyways, DirectX was chosen. Porting all rendering to DirectX took a long time, not only because it is a lot of work, but also because DirectX is very different and much more complicated compared to OpenGL. Not only rendering, but window creation, input handling and much more were implemented in a custom C++ layer. This allows to reduce the required managed-to-native calls.
