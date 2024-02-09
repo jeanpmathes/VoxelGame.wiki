@@ -23,7 +23,7 @@ The controls for the game are listed in the manual.
 
 ## Rendering
 
-[Section Buffers](https://github.com/jeanpmathes/VoxelGame/wiki/Section-Buffers)
+[Section Mesh Buffers](https://github.com/jeanpmathes/VoxelGame/wiki/Section-Buffers)
 
 [Block Texture Alpha](https://github.com/jeanpmathes/VoxelGame/wiki/Block-Texture-Alpha)
 
