@@ -17,10 +17,14 @@ The controls for the game are listed in the manual.
 
 # Technical Descriptions
 
+## Data Storage
+
+[Section Data](https://github.com/jeanpmathes/VoxelGame/wiki/Section-Data)
+
+## Rendering
+
 [Section Buffers](https://github.com/jeanpmathes/VoxelGame/wiki/Section-Buffers)
 
 [Block Texture Alpha](https://github.com/jeanpmathes/VoxelGame/wiki/Block-Texture-Alpha)
-
-[Section Data](https://github.com/jeanpmathes/VoxelGame/wiki/Section-Data)
 
 [Space Pipeline](https://github.com/jeanpmathes/VoxelGame/wiki/Space-Pipeline-Shader-Resources)
