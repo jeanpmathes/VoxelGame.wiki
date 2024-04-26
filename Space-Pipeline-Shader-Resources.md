@@ -41,7 +41,7 @@ The compute resources are used for animation and raytracing.
 
 | reg | space0 | space1 | space2 | space3+ |
 | --- | --- | --- | --- | --- |
-| 0 | bvh | texture slot 1 | texture slot 2 | animation data |
+| 0 | bvh | texture slot 1 | texture slot 2 | animation work data |
 | 1+ | geometry | texture slot 1 | texture slot 2 | animation src |
 
 ## UAV
