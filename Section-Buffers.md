@@ -19,7 +19,7 @@ Simple blocks where each block completly fills out a block space are placed in t
 This buffer exsits twice per section, one instance for opaque parts and one instance for transparent parts.
 
 `int: ---- ---- ---- ---- ---i iiii iiii iiii (i: texture index)` \
-`int: tttt tttt t--- ---- ---- ---- ---- FFFF (t: tint; F: common flags)` \
+`int: tttt tttt tttt ---- ---- ---- ---- FFFF (t: tint; F: common flags)` \
 `int: uuuu uuuu uuuu uuuu u--- ---- llll hhhh (u: u components of UV in base17; hl: texture repetition)` \
 `int: vvvv vvvv vvvv vvvv v--- ---- ---- ---- (v: v components of UV in base17)` 
 
@@ -29,7 +29,7 @@ Each quad has four uint associated with it, which are spread over the vertices o
 Simple blocks where each block completly fills out a block space are placed in this buffer.
 
 `int: ---- ---- ---- ---- ---i iiii iiii iiii (i: texture index)` \
-`int: tttt tttt t--- ---- ---- ---- ---- FFFF (t: tint; F: common flags)` \
+`int: tttt tttt tttt ---- ---- ---- ---- FFFF (t: tint; F: common flags)` \
 `int: uuuu uuuu uuuu uuuu u--- ---- ---- --du (u: u components of UV in base17; d: double size; u: upper part)` \
 `int: vvvv vvvv vvvv vvvv v--- ---- ---- ---- (v: v components of UV in base17)`
 
@@ -38,6 +38,6 @@ The fluid buffer is meant for the fluids.
 Each quad has four uint associated with it, which are spread over the vertices of that quad.
 
 `int: ---- ---- ---- ---- ---i iiii iiii iiii (i: texture index)` \
-`int: tttt tttt t--- ---- ---- ---- ---- FFFF (t: tint; F: common flags)` \
+`int: tttt tttt tttt ---- ---- ---- ---- FFFF (t: tint; F: common flags)` \
 `int: uuuu uuuu uuuu uuuu u--- ---- llll hhhh (u: u components of UV in base17; hl: texture repetition)` \
 `int: vvvv vvvv vvvv vvvv v--- ---- ---- ---- (v: v components of UV in base17)` 
