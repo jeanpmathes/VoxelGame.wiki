@@ -159,3 +159,10 @@ The previous world generation essentially only used the pre-generated map to dec
 
 ![Icebergs in the ocean](https://github.com/user-attachments/assets/7ba5298a-ba05-4002-b895-b969218154f5)
 ![An oasis in the desert](https://github.com/user-attachments/assets/4e02dd3b-1aa2-441e-b07e-ae1b51b5dd82)
+
+# Reworked Block Data and Definition System
+
+To simplify the creation of new blocks, the block system is fundamentally overhauled. The first issue with blocks is that each of those has six bits of memory, which have to be accessed with bitshifts. This is hard do read and write and also makes sharing of block behavior harder. It also wastes combinations for blocks where less different states are needed, and some blocks need more which is also not possible with the old system. The replacement system lets blocks define attributes, and each attribute then determines how many states it creates. By taking all attributes of a block, the total number of states can be determined. Chunks store the state ID and not the block ID in the new system. If this new system were applied to the inheritance based old block definitions, there would still be issues with composability. This is why the behavior system was added. It allows defining blocks as a set of behaviors. Behaviors communicate through events and aspects, where events are for cases with side-effects and aspects are used to calculate values from multiple contributions. Behaviors can require other behaviors, which can be used in cases where inheritance was useful previously. To give an example: Previously, snow was a GroundedModifiableHeightBlock, inheriting from ModifiableHeightBlock, which means that the code for Grounded was duplicated. In the new system, the relevant behaviors are just combined using a builder.
+
+<img width="1484" height="317" alt="image" src="https://github.com/user-attachments/assets/aa4f5888-7bc9-459d-890e-2a0a51347b9f" />
+
