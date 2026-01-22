@@ -168,3 +168,10 @@ If this new system were applied to the inheritance-based old block definitions, 
 
 <img width="1484" height="317" alt="image" src="https://github.com/user-attachments/assets/aa4f5888-7bc9-459d-890e-2a0a51347b9f" />
 
+# Improving Visual Quality
+
+The biggest issue with visual quality is aliasing. Post-processing anti-aliasing in the form of FXAA was easy to add, but mainly just made the image blurry. Increasing the rendering resolution is much better quality-wise, but has a too high impact on performance. Therefore, adaptive sampling is used, which increases the number of (ray) samples for a pixel if the variance of all previous samples is above a threshold. This achieves similar visual quality at a much smaller cost. Additionally, a more accurate skybox and a day-night-loop improve the look and pave the way for later steps. The images show the night-time skybox and the second shows which pixels have more samples taken, marked as red.
+
+<img width="1800" height="900" alt="2026-01-22__20-43-50-044-screenshot" src="https://github.com/user-attachments/assets/3a6af7ba-11dd-42d3-847b-5bc89a893e4b" />
+<img width="1800" height="900" alt="2026-01-22__20-43-44-177-screenshot" src="https://github.com/user-attachments/assets/98fbbe62-8e71-48f1-a65d-7c85241df910" />
+
